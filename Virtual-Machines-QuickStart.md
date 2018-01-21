@@ -38,7 +38,7 @@ When using the Atmosphere 'Web Shell' emulated terminal on either Atmosphere or 
 
 `alt` + `control` + `shift` on a PC
 
-Install Jupyter notebooks with Anaconda3
+## Install Jupyter Notebooks and Lab (with Anaconda3)
 
 ```
 ezj
